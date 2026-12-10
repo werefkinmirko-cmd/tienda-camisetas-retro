@@ -1,0 +1,235 @@
+:root {
+  --azul: #0d274a;
+  --celeste: #6cb4dc;
+  --dorado: #c9a227;
+  --fondo: #f5f8fa;
+  --texto: #1a1a1a;
+}
+
+body {
+  background-color: var(--fondo);
+  color: var(--texto);
+  font-family: "Inter", sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Bebas Neue", sans-serif;
+  color: var(--azul);
+  letter-spacing: 1.2px;
+}
+
+.navbar-brand img {
+  height: 60px;
+}
+
+main section {
+  padding: 60px 0;
+}
+
+.navbar {
+  background-color: var(--azul);
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+.navbar a:hover {
+  color: var(--dorado);
+}
+.carousel-caption {
+  text-align: left;
+  right: 15%;
+  bottom: 32px;
+  padding: 0;
+}
+
+.carousel-caption p {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.2rem;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
+  margin-bottom: 8px;
+}
+.carousel-caption .btn {
+  font-size: 0.75rem;
+  padding: 4px 12px;
+}
+
+#historia {
+  background-color: white;
+}
+#historia blockquote {
+  border-left: 5px solid var(--celeste);
+  padding-left: 20px;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.75rem;
+  color: var(--azul);
+}
+#historia blockquote p {
+  margin-bottom: 0;
+}
+
+#coleccion {
+  background-color: var(--fondo);
+}
+#coleccion .row {
+  row-gap: 24px;
+}
+
+#conjuntos {
+  background-color: white;
+}
+#conjuntos .row {
+  row-gap: 24px;
+}
+#conjuntos .card {
+  height: 100%;
+  border: 2px solid var(--celeste);
+  border-radius: 12px;
+  overflow: hidden;
+}
+#conjuntos .card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+#conjuntos .precio {
+  margin-top: auto;
+}
+
+.prenda {
+  background-color: white;
+  border-top: 3px solid var(--dorado);
+  border-radius: 12px;
+  padding: 20px;
+  height: 100%;
+}
+
+#leyendas {
+  background-color: var(--azul);
+  color: white;
+}
+#leyendas h2 {
+  color: var(--celeste);
+}
+#leyendas .accordion-item {
+  background-color: var(--azul);
+  border: 1px solid var(--celeste);
+}
+#leyendas .accordion-button {
+  background-color: var(--azul);
+  color: white;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+#leyendas .accordion-button:not(.collapsed) {
+  background-color: var(--celeste);
+  color: var(--azul);
+}
+
+#contacto {
+  background-color: var(--fondo);
+}
+#contacto legend {
+  font-size: 1rem;
+}
+footer {
+  background-color: var(--azul);
+  color: white;
+  padding: 40px 0 20px;
+}
+footer h2 {
+  color: var(--celeste);
+}
+footer a {
+  color: white;
+  text-decoration: none;
+}
+footer a:hover {
+  color: var(--dorado);
+}
+footer ul {
+  list-style: none;
+  padding-left: 0;
+}
+.copyright {
+  border-top: 1px solid var(--celeste);
+  padding-top: 10px;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.btn {
+  background-color: var(--celeste);
+  color: var(--azul);
+  border-radius: 20px;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+.btn:hover {
+  background-color: var(--dorado);
+  color: var(--azul);
+}
+
+.precio {
+  color: var(--dorado);
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+.alumno {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.alumno-foto {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.alumno-redes {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  gap: 10px;
+}
+
+.alumno-datos {
+  text-align: center;
+}
+
+@media (min-width: 992px) {
+  .navbar-brand img {
+    height: 100px;
+  }
+  .alumno {
+    flex-direction: row;
+    gap: 20px;
+  }
+  .alumno-datos {
+    text-align: left;
+  }
+  .alumno-redes {
+    justify-content: flex-start;
+  }
+  .carousel-caption {
+    right: 50%;
+    bottom: 15%;
+  }
+  .carousel-caption p {
+    font-size: 3rem;
+  }
+  .carousel-caption .btn {
+    font-size: 1rem;
+    padding: 8px 24px;
+  }
+}
